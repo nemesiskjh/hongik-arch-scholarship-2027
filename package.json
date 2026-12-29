@@ -1,0 +1,12 @@
+{
+  "name": "hongik-arch-scholarship-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "홍익대학교 건축학과(5년제) 2027-1학기 성적우수·소득무관 장학금 돌파구 요약 안내",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
